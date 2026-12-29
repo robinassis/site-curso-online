@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="shortcut icon" href="favicon/casa.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo/styleLogin.css">
+    
+</head>
+<body>
+
+     <!--HEADER-->
+
+     <header>
+        <nav class="nav-bar">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo2.png" alt="logo"></a>
+            </div>
+            <div class="nav-list">
+                
+                    <ul class="ul">
+                        <li class="nav-item"><a href="cursos.html" class="nav-link">Cursos</a></li>
+                        <li class="nav-item"><a href="sobreNos.html" class="nav-link">Sobre Nós</a></li>
+                        <li class="nav-item"><a href="trabalheConosco.html" class="nav-link">Trabalhe Conosco</a></li>
+                        <li class="nav-item"><a href="contato.html" class="nav-link">Contato</a></li>
+                        <div class="login">
+                              <button class="botao"><a href="login.html">Entrar</a></button>
+                        </div>
+                    </ul>
+                    
+                    
+                
+                
+                <div class="menuIcon">
+                <img src="img/menu.png" alt="menu">
+                </div>
+
+            </div>
+        </nav>    
+    </header>
+
+
+    
+
+    <main>
+        <br>
+        <br>
+        <br>
+        <div class="container">
+           
+           <div class="box">
+               <!-------------- Login Box ------------------------->
+               <div class="box-login" id="login">
+                   <div class="top-header">
+                       <h3>Olá!</h3>
+                       <small>Estamos muito felizes em vê-lo de volta</small>
+                   </div>
+                   <div class="input-group">
+                       <div class="input-field">
+                           <input type="text" class="input-box" id="logEmail" required>
+                           <label for="logEmail" >Endereço de Email</label>
+                       </div>
+                       <div class="input-field">
+                           <input type="password"
+                           class="input-box"     id="logPassword" required>
+                           <label for="logPassword">Senha</label>
+                           <div class="eye-area">
+                               <div class="eye-box" onclick="myLogPassword()">
+                                   <i class="bi bi-eye-fill" id="eye"></i>
+                                   <i class="bi bi-eye-slash" id="eye-slash"></i>
+                               </div>
+                           </div>
+                       </div>
+                       <div class="remember">
+                           <input type="checkbox" id="formCheck" class="check">
+                           <label for="formCheck">Lembra-me</label>
+                       </div>
+                       <div class="input-field">
+                           <input type="submit" class="input-submit" value="Logar">
+                       </div>
+                       <div class="forgot">
+                           <a href="#">Esqueceu a senha?</a>
+                       </div>
+        
+                   </div>
+               </div>
+               <!------------- Register------------------------------------->
+               <div class="box-register" id="register">
+                   <div class="top-header">
+                       <h3>Cadastre-se agora!</h3>
+                       <small>Estamos muito felizes em tê-lo conosco</small>
+                   </div>
+                   <div class="input-group">
+                       <div class="input-field">
+                           <input type="text" class="input-box" id="regUser" required>
+                           <label for="regUser" >Nome do Usuário</label>
+                       </div>
+                       <div class="input-field">
+                           <input type="text" class="input-box" id="regEmail" required>
+                           <label for="regEmail" >Endereço de Email</label>
+                       </div>
+                       <div class="input-field">
+                           <input type="password"
+                           class="input-box"     id="regPassword" required>
+                           <label for="regPassword">Senha</label>
+                           <div class="eye-area">
+                               <div class="eye-box" onclick="myRegPassword()">
+                                   <i class="bi bi-eye-fill" id="eye-2"></i>
+                                   <i class="bi bi-eye-slash" id="eye-slash-2"></i>
+                               </div>
+                           </div>
+                       </div>
+                       <div class="remember">
+                           <input type="checkbox" id="formCheck-2" class="check">
+                           <label for="formCheck-2">Lembra-me</label>
+                       </div>
+                       <div class="input-field">
+                           <input type="submit" class="input-submit" value="Cadastrar">
+                       </div>
+                       <div class="forgot">
+                           <a href="#">Esqueceu a senha?</a>
+                       </div>
+        
+                   </div>
+               </div>
+               <!----------- switch--------------->
+               <div class="switch">
+                   <a href="#" class="login" onclick="login()">Login</a>
+                   <a href="#" class="login" onclick="register()">Registra-se</a>
+                   <div class="btn-active" id="btn">
+                   </div>
+               </div>
+           </div>
+            </div>
+            <br>
+            <br>
+            <br>
+    </main>
+
+    <footer>
+        <div class="interface1">
+            <h2>Nosso Contato</h2>
+            <div class="contato1">
+                <p>(11)9xxxx-xxxx</p>
+                <p>(11)xxxx-xxxx</p>
+                <p>praticadolar@praticadolar.com.br</p>
+            </div>
+        </div>
+        <div class="interface">
+            <div class="util">
+                <h2>Links Úteis</h2>
+                <a href="#">Sobre nós</a>
+                <a href="#">FAQ</a>
+                <a href="#">Trabalhe Conosco</a>
+            </div>
+            <div class="contato">
+                <h2>Contato</h2>
+                <div class="contatos">
+                    <abbr title="Whatsapp"><a href="https://wa.me/55119" target="_blank"><i class="bi bi-whatsapp"></i></a></abbr>
+                <abbr title="Email"><a href="contato.html"><i class="bi bi-envelope"></i></a></abbr>
+                <abbr title="Telegram"><a href="https://t.me/praticadolar" target="_blank"><i class="bi bi-telegram"></i></a></abbr>
+                </div>
+            </div>
+            <div class="pagamento">
+                <h2>Pagamento</h2>
+                <div class="pagamentos">
+                    <img src="img/boleto2.png" alt="boleto">
+                    <img src="img/pix2.png" alt="pix">
+                    <img src="img/mastercard2.png" alt="cartão de crédito">
+                    <img src="img/cielo2.png" alt="cartão de débito">
+                    <img src="img/visa2.jpg" alt="">
+                    <img src="img/americanExpress2.jpeg" alt="">
+                </div>
+            </div>
+            <div class="redes">
+                <h2>Redes</h2>
+                <div class="redeSociais">
+                    <abbr title="Facebook"><a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook"></i></a></abbr>
+                <abbr title="Instagram"><a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a></abbr>
+                <abbr title="YouTube"><a href="https://www.youtube.com" target="_blank"><i class="bi bi-youtube"></i></a></abbr>
+                <abbr title="Linkedln"><a href="https://www.linkedin.com" target="_blank"><i class="bi bi-linkedin"></i></a></abbr>
+                </div>
+            </div>
+    
+        </div>
+       
+        <div class="copyright">
+            <p>Copyright 2025 &copy Todos os direitos reservados.</p>
+        </div>
+        
+    </footer>
+    
+    
+    <script>
+
+        var x = document.getElementById('login');
+        var y = document.getElementById('register');
+        var z = document.getElementById('btn');
+
+        function login() {
+            x.style.left = "27px";
+            y.style.left = "-350px";
+            z.style.left = "0px";
+        }
+        function register() {
+            x.style.left = "-350px";
+            y.style.left = "25px";
+            z.style.left = "150px";
+        }
+
+        //view password codes
+
+        function myLogPassword() {
+            var a = document.getElementById('logPassword');
+            var b = document.getElementById('eye');
+            var c = document.getElementById('eye-slash');
+
+            if(a.type === "password"){
+                a.type = "text"
+                b.style.opacity = "0";
+                c.style.opacity = "1";
+            }else{
+               a.type = "password"
+               b.style.opacity = "1";
+               c.style.opacity = "0";
+            }
+        }
+
+        function myRegPassword() {
+            var d = document.getElementById('regPassword');
+            var b = document.getElementById('eye-2');
+            var c = document.getElementById('eye-slash-2');
+
+            if(d.type === "password"){
+                d.type = "text"
+                b.style.opacity = "0";
+                c.style.opacity = "1";
+            }else{
+               d.type = "password"
+               b.style.opacity = "1";
+               c.style.opacity = "0";
+            }
+        }
+
+        /*menu hamburguer - responsividade*/
+
+var menuIcon = document.querySelector('.menuIcon');
+var ul=document.querySelector('.ul');
+
+menuIcon.addEventListener('click', ()=>{
+    
+     if (ul.classList.contains ('ativo')){
+           ul.classList.remove('ativo');
+           document.querySelector('.menuIcon img').src = 'img/menu.png';
+
+     }else{
+         ul.classList.add('ativo');
+         document.querySelector('.menuIcon img').src = 'img/close.png';
+
+
+     }
+})
+</script>
+
+
+    
+</body>
+</html>

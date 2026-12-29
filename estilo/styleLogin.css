@@ -1,0 +1,650 @@
+@charset "UTF-8";
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Configuração global da página*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Fim da configuração global da página*/
+
+/*Variáveis de cor e fonte*/
+:root{ 
+    /*cores*/
+    --cor1:#0A0F0D; /*Noite*/
+    --cor2:#FE5F00; /*Laranja Panetone*/
+    --cor3:#DCEED1; /*Nyanza*/
+    --cor4:#006992; /*Cerúleo*/
+    --cor5:#FFFFFF; /*Branco*/
+
+    /*fontes*/
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-destaque: "Lato", Arial, sans-serif;
+    --fonte-destaque2: "Roboto", serif;
+
+}
+/*Fim de Variáveis de cor e fonte*/
+
+
+body {
+    background-color:var(--cor3) ;
+    overflow-x: hidden;
+    
+}
+
+/*HEADER*/
+
+header {
+    background-color: var(--cor1);
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.253);
+    padding: 20px;
+}
+
+
+.nav-bar {
+    display: flex;
+    justify-content: space-around;
+    padding: 1.5rem 6rem;
+    
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    
+}
+
+.logo img {
+    width: 150px;
+    display: block;
+   
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav-list ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    
+}
+
+.nav-item {
+    margin: 0 15px;
+    
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: var(--fonte-destaque);
+    color: var(--cor5);
+    font-weight: bold;
+    
+}
+
+
+.login .botao {
+    width: 140px;
+    height: 40px;
+    margin: 15px;
+    font-size: 20px;
+    padding: 5px;
+    color: var(--cor5);
+    border: none;
+    margin-top: 0px;
+    cursor:  pointer;
+    border-radius: 5px;
+    background-color:var(--cor2);
+    
+}
+
+.login .botao a {
+    color: var(--cor5);
+    text-decoration: none;
+    
+}
+
+/*HEADER*/
+
+
+
+.login .botao:hover {
+    background-color: var(--cor4);
+}
+
+.mobile-menuIcon, .mobile-menu{
+    display: none;
+}
+
+
+/*FOOTER*/
+
+footer {
+    background-color: var(--cor1);
+    position: static;
+}
+
+.interface1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center; 
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+    border-bottom: 0.5px solid var(--cor5);
+}
+
+.interface1 h2 {
+    color: var(--cor2);
+    font-size: 50px;
+    font-weight: bold;
+    margin: auto;
+    text-align: center;
+}
+
+.interface1 .contato1 > p {
+    display: flex;
+    justify-content: center;
+    color: var(--cor5);
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+
+.interface {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+    border-bottom: 0.5px solid var(--cor5);
+    
+}
+
+.interface h2 {
+    color: var(--cor5);
+    font-size: 25px;   
+}
+
+.interface p {
+    color: var(--cor5);
+    font-size: 5px;
+}
+
+.interface div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start
+    
+}
+
+.util{
+    margin-top: 60px;
+}
+.util h2 {
+    color: var(--cor2);
+    padding: 15px;
+    
+}
+
+
+.util  a {
+    text-decoration: none;
+    color: var(--cor5);
+    line-height: 30px;
+    margin: auto;
+    font-size: 12px;
+}
+
+.contato h2 {
+    color: var(--cor2);
+    padding: 15px;
+    margin: auto;
+
+}
+
+.contato .contatos {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    gap: 20px;
+    font-size: 25px;
+    
+}
+
+.contato  a {
+    text-decoration: none;
+    color: var(--cor5);
+    line-height: 30px;
+    margin:auto;
+}
+ 
+.pagamento img {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+}
+
+.pagamento .pagamentos {
+    max-width: 200px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 10px;
+    
+}
+
+
+.pagamento h2 {
+    color: var(--cor2);
+    padding: 15px;
+    margin: auto;
+}
+
+
+
+.pagamento img {
+    width: 50px;
+    
+}
+
+.pagamento {
+    margin-top: 30px;
+}
+
+.redes .redeSociais {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    gap: 20px;
+    font-size: 25px;
+    
+}
+
+.redes h2 {
+    color: var(--cor2);
+    padding: 15px;
+    margin:auto;
+}
+
+
+.redes  a {
+    display: flex;
+    align-content: center;
+    text-decoration: none;
+    color: var(--cor5);
+    line-height: 30px;
+    margin: auto;
+}
+
+
+
+.copyright {
+    max-width: 800px;
+    color: var(--cor5);
+    font-size: 15px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+/*FIM DO FOOTER*/
+
+body {
+    background-color: var(--cor3);
+ }
+ 
+ main {
+     max-width: 800px;
+     background-color: var(--cor5);
+     margin: 80px auto 80px auto;
+     border-radius: 10px;
+     box-shadow: 5px 9px 13px 0px rgba(0, 0, 0, 0.226);
+ }
+ 
+ 
+ .container {
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     width: 100%;
+        
+ }
+ 
+ /*FIM DA CONFIGURAÇÃO DO CORPO DA PÁGINA*/
+ 
+ /*BANNER*/
+ .login{
+     position: relative;
+     
+ }
+ 
+ .texto {
+     position: absolute;
+     top: 50%;
+     left: 38%;
+     transform: translate(-50%, -50%);
+     z-index: 1;
+     
+     
+     
+ }
+ 
+ .login .texto > h1 {
+     position: absolute;
+     font-size: 100px;
+     text-align: center;
+     font-family: var(--fonte-destaque2);
+     font-weight: 600;
+     font-style: normal;
+     color: var(--cor5);
+     display: flex;
+     flex-direction: row;
+     align-content: center;
+     width: 700px;
+     margin: auto;
+    
+ }
+ 
+ .login img {
+     width: 100%;
+     margin: auto;
+     height: 400px;
+ }
+ 
+ .login .texto h1 {
+     color: var(--cor5);
+ 
+ }
+ 
+ /*FIM DO BANNER*/
+ 
+ 
+ /*caixa de login*/ 
+ 
+ .box {
+     width: 400px;
+     display: flex;
+     justify-content: flex-end;
+     position: relative;
+     padding: 60px 20px 30px 20px;
+     height: 620px;
+     width: 350px;
+     background-color: #2c2c2c7c ;
+     border-radius: 30px;
+     -webkit-backdrop-filte: blur(15px);
+     backdrop-filter: blur(50px);
+     border: 3px solid rgb(255, 255, 255, 0.2);
+     overflow: hidden;
+     box-shadow: 5px 9px 13px 0px rgba(0, 0, 0, 0.226);
+     
+ }
+ 
+ .box-login {
+     position: absolute;
+     width: 85%;
+     left: 27px;
+     transition: .5s ease-in-out;
+ }
+ 
+ .box-register{
+     position: absolute;
+     width: 85%;
+     right: -350px;
+     transition: .5s ease-in-out;
+ 
+ }
+ 
+ .top-header{
+     text-align: center;
+     margin: 30px 0;
+ }
+ 
+ .top-header h3 {
+     font-size: 22px;
+     font-weight: 600;
+     margin-bottom: 8px;
+ }
+ 
+ 
+ .input-group {
+     width: 100%;
+ }
+ 
+ .input-field {
+     margin: 12px 0;
+     position: relative;
+ }
+ 
+ .input-box{
+     width: 100%;
+     height: 50px;
+     font-size: 15px;
+     color: #040404;
+     border: none;
+     border-radius: 10px;
+     padding: 7px 45px 0 20px;
+     background: white;
+     backdrop-filter: blur(2px);
+     outline: none;
+ }
+ 
+ .input-field label {
+     position: absolute;
+     left: 20px;
+     top: 15px;
+     font-size: 15px;
+     transition: .3s ease-in-out;
+ }
+ 
+ .input-box:focus ~ label,.input-box:valid ~ label {
+     top: 2px;
+     font-size: 10px;
+     color: #c12828;
+     font-weight: 500;
+ }
+ 
+ .eye-area{
+     position: absolute;
+     top: 25px;
+     right: 25px;
+ }
+ 
+ .eye-box{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     position: relative;
+ }
+ 
+ .eye-area i {
+     position: absolute;
+     color: #fe8c00;
+     cursor: pointer;
+ }
+ 
+ #eye, #eye-2{
+     opacity: 1;
+ }
+ 
+ #eye-slash, #eye-slash-2{
+     opacity: 0;
+ }
+ 
+ .remember {
+     display: flex;
+     font-size: 13px;
+     margin: 12px 0 30px 0;
+     color: #000;
+ }
+ 
+ .check {
+     margin-right: 8px;
+     width: 14px;
+ }
+ 
+ .input-submit {
+     width: 100%;
+     height: 50px;
+     font-size: 15px;
+     font-weight: 500;
+     border: none;
+     border-radius: 10px;
+     background: #fe8c00;
+     color: #fff;
+     box-shadow: 0px 4px 20px rgba(62, 9, 9, 0.145);
+     cursor: pointer;
+     transition: .4s;
+ }
+ 
+ .input-submit:hover{
+     background: #db3e00;
+     box-shadow: 0px 4px 20px rgba(62, 9, 9, 0.32);
+ }
+ 
+ .forgot{
+     text-align: center;
+     font-size: 13px;
+     font: 500;
+     margin-top: 40px;
+ }
+ 
+ .forgot a {
+     text-decoration: none;
+     color: #000;
+ }
+ 
+ .switch {
+     display: flex;
+     position: absolute;
+     bottom: 50px;
+     left: 25px;
+     width: 85%;
+     height: 50px;
+     background: #fff;
+     backdrop-filter: blur(10px);
+     border-radius: 10px;
+     box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+     overflow: hidden;
+ 
+ }
+ 
+ .switch a{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 14px;
+     font-weight: 500;
+     color: #000;
+     text-decoration: none;
+     width: 50%;
+     border-radius: 10px;
+     z-index: 10;
+ 
+ }
+ 
+ #btn {
+     position: absolute;
+     bottom: 0;
+     left: 0;
+     width: 145px;
+     height: 50px;
+     background: #cccccd;
+     box-shadow: 2px 0px 12px rgba(0, 0, 0, 0.1);
+     border-radius: 10px;
+     transition: .5 ease-in-out;
+ 
+ }
+ 
+ /*FIM DA CAIXA DE LOGIN*/
+
+ /*RESPONSIVIDADE DO SITE*/
+
+.menuIcon {
+    
+    display: none;
+    position: relative;
+    z-index: 10;
+    
+    
+}
+
+@media (max-width: 960px){
+
+    .menuIcon{
+        display: block;
+        margin: 0 150px;
+
+    }
+
+    .ul{
+        position: fixed;
+        background-color: var(--cor1);
+        top: 0;
+        width: 100%;
+        height: 100%;
+        left: 100%;
+        transition: 0.3s;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        line-height: 25px;
+        z-index: 3;
+        gap: 30px;
+        
+    }
+    
+    ul.ativo{
+        left: 0;
+    }
+    .container nav .ul li{
+        font-size: 20px;
+        margin: 15px 0;
+
+    }
+
+    /*FOOTER*/
+
+    .interface1 {
+        margin: auto;
+        
+    }
+
+    .interface1 h1 {
+        text-align: center;
+        margin: auto;
+    }
+
+    .interface1 .contato1 p {
+        text-align: center;
+        font-size: 20px;
+        
+    }
+
+    .interface {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .interface .util a {
+        margin: auto;
+    }
+
+    /*FIM DO FOOTER*/
+}

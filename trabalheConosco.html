@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhe Conosco</title>
+    <link rel="shortcut icon" href="favicon/casa.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo/styleTrabalhe.css">
+</head>
+<body>
+
+     <!--HEADER-->
+     <header>
+        <nav class="nav-bar">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo2.png" alt="logo"></a>
+            </div>
+            <div class="nav-list">
+                
+                    <ul class="ul">
+                        <li class="nav-item"><a href="cursos.html" class="nav-link">Cursos</a></li>
+                        <li class="nav-item"><a href="sobreNos.html" class="nav-link">Sobre Nós</a></li>
+                        <li class="nav-item"><a href="trabalheConosco.html" class="nav-link">Trabalhe Conosco</a></li>
+                        <li class="nav-item"><a href="contato.html" class="nav-link">Contato</a></li>
+                        <div class="login">
+                              <button class="botao"><a href="login.html">Entrar</a></button>
+                        </div>
+                    </ul>
+                    
+                    
+
+                
+                <div class="menuIcon">
+                <img src="img/menu.png" alt="menu">
+                </div>
+
+            </div>
+        </nav>    
+    </header>
+<!--HEADER--> 
+
+<section class="banner">
+    <div class="trabalhe">
+        <img src="img/currículoCamada.jpg" alt="">
+        <div class="texto">
+            <h1>Trabalhe Conosco</h1>
+        </div>
+    </div>
+</section>
+
+<main>
+    
+    <div class="main-container">
+        <div class="container">
+           
+            <div class="formulario">
+                <form method="get" autocomplete="on">
+                    <fieldset class="formulario1">
+                        <legend class="subtitulo"></legend>
+                        <label for="nome">Digite o seu nome</label>
+                        <br>
+                        <input type="text" name="nome" id="nome" size="60" autocomplete="cc-name" minlength="5" maxlength="50" required>
+                        <br>
+                        <br>
+                        <label for="email">Digite o seu e-mail</label>
+                        <br>
+                        <input type="email" name="email"
+                        placeholder="email@email.com.br" size="60" id="email" autocomplete="email" required>
+                        <br>
+                        <br>
+                        <label for="itel">Digite o seu celular</label>
+                        <br>
+                        <input type="tel" name="tel" id="itel" autocomplete="tel"
+                        pattern="^\d{2}\-\d{4,5}-\d{4}$" required
+                        placeholder="xx-xxxxx-xxxx">
+                        <br>
+                        <br>
+                    </fieldset>
+                    <br>
+
+                    <fieldset class="formulario2">
+                        <legend class="anexo">Anexe o seu currículo (máximo de 5 MB)</legend>
+                       <label for="Curriculo"></label>
+                       <input type="file" name="arquivo">
+                    </fieldset>
+                    <br>
+
+                    <fieldset class="formulario3" >
+                        <legend>Mensagem</legend>
+                        <textarea cols="59" rows="5" placeholder="Descreva a sua experiência aqui."
+                        name="observacao" required ></textarea>
+
+                    </fieldset>
+                    <br>
+
+                    <div class="bottom">
+                        <input type="submit" value="Enviar">
+                        <input type="reset" value="Limpar">
+                    </div>
+                </form>
+            </div>
+        </div>
+</main>
+
+<footer>
+    <div class="interface1">
+        <h2>Nosso Contato</h2>
+        <div class="contato1">
+            <p>(11)9xxxx-xxxx</p>
+            <p>(11)xxxx-xxxx</p>
+            <p>praticadolar@praticadolar.com.br</p>
+        </div>
+    </div>
+    <div class="interface">
+        <div class="util">
+            <h2>Links Úteis</h2>
+            <a href="#">Sobre nós</a>
+            <a href="#">FAQ</a>
+            <a href="#">Trabalhe Conosco</a>
+        </div>
+        <div class="contato">
+            <h2>Contato</h2>
+            <div class="contatos">
+                <abbr title="Whatsapp"><a href="https://wa.me/55119" target="_blank"><i class="bi bi-whatsapp"></i></a></abbr>
+                <abbr title="Email"><a href="contato.html"><i class="bi bi-envelope"></i></a></abbr>
+                <abbr title="Telegram"><a href="https://t.me/praticadolar" target="_blank"><i class="bi bi-telegram"></i></a></abbr>
+            </div>
+        </div>
+        <div class="pagamento">
+            <h2>Pagamento</h2>
+            <div class="pagamentos">
+                <img src="img/boleto2.png" alt="boleto">
+                <img src="img/pix2.png" alt="pix">
+                <img src="img/mastercard2.png" alt="cartão de crédito">
+                <img src="img/cielo2.png" alt="cartão de débito">
+                <img src="img/visa2.jpg" alt="">
+                <img src="img/americanExpress2.jpeg" alt="">
+            </div>
+        </div>
+        <div class="redes">
+            <h2>Redes</h2>
+            <div class="redeSociais">
+                <abbr title="Facebook"><a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook"></i></a></abbr>
+                <abbr title="Instagram"><a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a></abbr>
+                <abbr title="YouTube"><a href="https://www.youtube.com" target="_blank"><i class="bi bi-youtube"></i></a></abbr>
+                <abbr title="Linkedln"><a href="https://www.linkedin.com" target="_blank"><i class="bi bi-linkedin"></i></a></abbr>
+            </div>
+        </div>
+
+    </div>
+   
+    <div class="copyright">
+        <p>Copyright 2025 &copy Todos os direitos reservados.</p>
+    </div>
+    
+</footer>
+
+<script src="javaScript/scriptTrabalhe.js"></script>
+
+    
+</body>
+</html>
